@@ -16,7 +16,7 @@ Smart Queue is a priority queuing application to make the process of placing and
 
 
 ## Employee
-#### AddRequest
+### Add Service Request
 
 To add a service request, first route to `localhost:3000`, then click on "Add Service Request" button. You need to enter the id. If you input something wrong, you'll get notified at the top of the page, or if you add a request successfully, you'll be notified with a success message. 
 
