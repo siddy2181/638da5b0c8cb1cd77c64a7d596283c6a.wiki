@@ -23,10 +23,6 @@ To add a service request, first route to `localhost:3000`, then click on "Add Se
 
 A field that needs your notice:
 - Work Order ID: Has to be a positive numeric value up to int64. 
-![HomeScreen](https://gfycat.com/DishonestGloriousIbizanhound)
-
-![Alt Text](https://gfycat.com/DigitalTameHarpyeagle)
-
 ### Check Wait Time
 
 Click on the  Get average wait time button in the check wait time division. It opens up a Modal to display the average wait time of the first placed request
