@@ -23,7 +23,8 @@ To add a service request, first route to `localhost:3000`, then click on "Add Se
 
 A field that needs your notice:
 - Work Order ID: Has to be a positive numeric value up to int64. 
- ![Alt Text](https://gfycat.com/DigitalTameHarpyeagle)
+
+![Alt Text](https://gfycat.com/DigitalTameHarpyeagle)
 
 ### Check Wait Time
 
