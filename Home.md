@@ -1,7 +1,8 @@
 # Getting Started
 
-Smart Queue is a priority queuing application to make the process of placing and servicing a work order request efficient. 
-[Overview of Functioning](https://www.youtube.com/watch?v=0rN8Kjd6p0E)
+Smart Queue is a priority queuing application to make the process of placing and servicing a work order request efficient.
+ 
+### [Overview of Functioning(Video)](https://www.youtube.com/watch?v=0rN8Kjd6p0E)
 # Welcome to efficient work order servicing!
 
 ### Catogory
